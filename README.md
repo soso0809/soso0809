@@ -43,7 +43,7 @@
 | <img src="ducks/blue.svg" height="18" /> **03** | [`minishell`](https://github.com/soso0809/minishell) · [`philosophers`](https://github.com/soso0809/philosophers) | ![](https://img.shields.io/badge/validated-B9FBC0?style=flat-square) |
 | <img src="ducks/green.svg" height="18" /> **04** | [`cub3D`](https://github.com/ooiac/cub3d) · [`NetPractice`](https://github.com/soso0809/netpractice) · [`CPP 00 → 04`](https://github.com/soso0809/cpp) | ![](https://img.shields.io/badge/validated-B9FBC0?style=flat-square) |
 | <img src="ducks/orange.svg" height="18" /> **05** | [`webserv`](https://github.com/soso0809/webserv_final) · [`CPP 05 → 09`](https://github.com/soso0809/cpp) · [`Inception`](https://github.com/soso0809/inception) | ![](https://img.shields.io/badge/validated-B9FBC0?style=flat-square) |
-| <img src="ducks/grey.svg" height="18" /> **06** | `ft_transcendence` | ![](https://img.shields.io/badge/unlocked-FFD6A5?style=flat-square) |
+| <img src="ducks/grey.svg" height="18" /> **06** | `ft_transcendence` · [`exam rank 06`](https://github.com/soso0809/rank06exam) | ![](https://img.shields.io/badge/unlocked-FFD6A5?style=flat-square) |
 
 <details>
 <summary><b>🌼 Rank 05 in detail</b></summary>
